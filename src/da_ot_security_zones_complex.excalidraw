@@ -258,8 +258,8 @@
     },
     {
       "type": "text",
-      "version": 145,
-      "versionNonce": 719464980,
+      "version": 156,
+      "versionNonce": 16616911,
       "isDeleted": false,
       "id": "wfIJg4yDVu9-_SViz7cfY",
       "fillStyle": "hachure",
@@ -268,26 +268,26 @@
       "roughness": 1,
       "opacity": 100,
       "angle": 0,
-      "x": 550.4960403442383,
+      "x": 531.0560684204102,
       "y": 328.4,
       "strokeColor": "#000000",
       "backgroundColor": "transparent",
-      "width": 119.00791931152344,
+      "width": 157.8878631591797,
       "height": 43.2,
       "seed": 1094709614,
       "groupIds": [],
       "roundness": null,
       "boundElements": [],
-      "updated": 1794696983482,
+      "updated": 1796614602734,
       "link": null,
       "locked": false,
       "fontSize": 16,
       "fontFamily": 6,
-      "text": "Master Servers,\nHistorians, HMIs",
+      "text": "Management Servers,\nHistorians, HMIs",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "lpnYuYXuC9IbDMj-QJtn8",
-      "originalText": "Master Servers, Historians, HMIs",
+      "originalText": "Management Servers, Historians, HMIs",
       "lineHeight": 1.35,
       "baseline": 33,
       "index": "a7",
@@ -2262,7 +2262,7 @@
       "version": 64,
       "versionNonce": 859953708,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794697300307,
       "link": null,
       "locked": false,
@@ -3770,12 +3770,7 @@
       "index": "b0n",
       "frameId": null,
       "roundness": null,
-      "boundElements": [
-        {
-          "id": "kR0f5SG6A8Z9mxEKGz-ge",
-          "type": "arrow"
-        }
-      ],
+      "boundElements": [],
       "link": null,
       "locked": false
     },
@@ -3808,12 +3803,7 @@
       "index": "b0o",
       "frameId": null,
       "roundness": null,
-      "boundElements": [
-        {
-          "id": "kKMYdZdoc9HKcwayntpRP",
-          "type": "arrow"
-        }
-      ],
+      "boundElements": [],
       "link": null,
       "locked": false
     },
@@ -3842,7 +3832,7 @@
       "version": 101,
       "versionNonce": 1982831404,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1794699799447,
       "link": null,
       "locked": false,
