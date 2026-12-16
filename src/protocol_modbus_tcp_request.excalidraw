@@ -1740,10 +1740,6 @@
         {
           "id": "OWlEb5BbqE6lvCIulkq6g",
           "type": "arrow"
-        },
-        {
-          "id": "DOzEEv3NlCy3KA9yAFXEF",
-          "type": "arrow"
         }
       ],
       "updated": 1796098260570,
@@ -1991,10 +1987,6 @@
           "type": "arrow"
         },
         {
-          "id": "690dz1smpKDJDnQm6qCSb",
-          "type": "arrow"
-        },
-        {
           "id": "-2RpCe6sinkZ_eXECYC_e",
           "type": "arrow"
         },
@@ -2050,8 +2042,8 @@
     },
     {
       "type": "rectangle",
-      "version": 228,
-      "versionNonce": 1838873193,
+      "version": 268,
+      "versionNonce": 639977706,
       "isDeleted": false,
       "id": "N9MeMlcew0Y6oID7rEFap",
       "fillStyle": "solid",
@@ -2064,8 +2056,8 @@
       "y": -1000,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "#ffd8a8",
-      "width": 240,
-      "height": 40,
+      "width": 259.99999999999994,
+      "height": 37,
       "seed": 1193976877,
       "groupIds": [
         "RYrBKrB57uot3lJ4oSv_w"
@@ -2082,15 +2074,15 @@
           "type": "arrow"
         }
       ],
-      "updated": 1796097955900,
+      "updated": 1797455475406,
       "link": null,
       "locked": false,
       "index": "am"
     },
     {
       "type": "text",
-      "version": 258,
-      "versionNonce": 94452713,
+      "version": 264,
+      "versionNonce": 193371690,
       "isDeleted": false,
       "id": "rJuPYedRJcM5pfkCzZ6db",
       "fillStyle": "hachure",
@@ -2100,10 +2092,10 @@
       "opacity": 100,
       "angle": 0,
       "x": 1125,
-      "y": -993.5,
+      "y": -995,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
-      "width": 197.63978576660156,
+      "width": 227.8597412109375,
       "height": 27,
       "seed": 291684643,
       "groupIds": [
@@ -2112,16 +2104,16 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1796094280275,
+      "updated": 1797455474806,
       "link": null,
       "locked": false,
       "fontSize": 20,
       "fontFamily": 6,
-      "text": "Function Data (varies)",
+      "text": "Func. Data (Read/Writes)",
       "textAlign": "left",
       "verticalAlign": "middle",
       "containerId": "N9MeMlcew0Y6oID7rEFap",
-      "originalText": "Function Data (varies)",
+      "originalText": "Func. Data (Read/Writes)",
       "lineHeight": 1.35,
       "baseline": 19,
       "index": "an",
@@ -2739,7 +2731,7 @@
       "version": 253,
       "versionNonce": 746963751,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796098302381,
       "link": null,
       "locked": false,
@@ -2794,8 +2786,8 @@
     },
     {
       "type": "text",
-      "version": 358,
-      "versionNonce": 1343120743,
+      "version": 386,
+      "versionNonce": 1881458474,
       "isDeleted": false,
       "id": "_jjnZ42sNzbdRoFefW5y3",
       "fillStyle": "hachure",
@@ -2808,7 +2800,7 @@
       "y": -639.5,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
-      "width": 230.1397705078125,
+      "width": 244.51974487304688,
       "height": 27,
       "seed": 1203580327,
       "groupIds": [
@@ -2817,16 +2809,16 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1796098302381,
+      "updated": 1797455529759,
       "link": null,
       "locked": false,
       "fontSize": 20,
       "fontFamily": 6,
-      "text": "Diag. Subcodes (2-Bytes)",
+      "text": "Func. Data (Diag. Subcode)",
       "textAlign": "left",
       "verticalAlign": "middle",
       "containerId": "0usd9LQ_yEWBFXfT_ujon",
-      "originalText": "Diag. Subcodes (2-Bytes)",
+      "originalText": "Func. Data (Diag. Subcode)",
       "lineHeight": 1.35,
       "baseline": 19,
       "index": "b0H",
